@@ -1,0 +1,7 @@
+scapy
+pandas
+networkx
+matplotlib
+streamlit
+jinja2
+scikit-learn
